@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: flet
-  version: "1.2.2"
+  version: "1.2.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/flet-${{ version }}.tar.gz
-  sha256: ffe072c0fae897931e87bc05bb0ff4351a5b328d132b54a7ebe453b8ca183a30
+  sha256: 64ea833ba15aa977ed17360276f61a74142094b1eed75a77f9c3f7e84de7696f
 
 build:
   number: 0
